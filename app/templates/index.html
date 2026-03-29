@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3-Tier App | Ajay Autade</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 60px 50px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            max-width: 600px;
+        }
+
+        h1 {
+            font-size: 2.2em;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .author {
+            font-size: 1.1em;
+            font-style: italic;
+            opacity: 0.8;
+            margin-bottom: 30px;
+        }
+
+        .info-box {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .info-row:last-child { border-bottom: none; }
+
+        .label { opacity: 0.7; }
+
+        .healthy { color: #4ade80; font-weight: bold; }
+        .unhealthy { color: #f87171; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hello, How are You doing Today?</h1>
+        <p class="author">— from author Ajay Autade</p>
+
+        <div class="info-box">
+            <div class="info-row">
+                <span class="label">Instance ID</span>
+                <span>{{ instance_id }}</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Database</span>
+                <span class="{{ db_class }}">{{ db_status }}</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Architecture</span>
+                <span>3-Tier (ALB → EC2 → RDS)</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
