@@ -1,5 +1,8 @@
 # AWS 3-Tier Architecture with Terraform
 
+> **Write-up:** [how this project is built, decision by decision](https://ajayautade.com/projects/aws-3tier-architecture) · **Related:** [A 3-tier AWS architecture in Terraform, tier by tier](https://ajayautade.com/blog/aws-3-tier-architecture-terraform)
+
+
 Production-ready AWS 3-tier architecture provisioned entirely with Terraform. Deploys a Flask application across multiple availability zones with auto scaling and a managed MySQL database.
 
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
